@@ -41,6 +41,7 @@ This are the crop zone for digit identification
 * Add the new detected board
 * Pause the AI processing
 * Enabled Flash LED
+* You can view and download the image by clicking the camera.
 <img width="496" height="845" alt="image" src="https://github.com/user-attachments/assets/87ca3598-340f-45e6-9036-3b483579899c" />
 
 ## [Optional] Zoom 
@@ -61,4 +62,22 @@ When your parameters are good, you can set them in config.yaml
     height: 88 #  multiple of 4 and 4:3 proportions with width for best quality
 
 
- 
+## Set crop zones
+
+ - Download the image
+ - Copy it into ./tools folder
+
+run 
+
+    python draw_regions.py myimage.jpg
+
+Draw you crop zones, press s key to save and q to quit
+regions.json is generated with your crop zones
+
+You can set them in globals_AI_component.yaml
+or test them in 
+http://[hassio]/developer-tools/action >esphome.[s3cam_tflite]_set_crop_zones
+
+## Final compile
+
+      esphome run config.yaml
