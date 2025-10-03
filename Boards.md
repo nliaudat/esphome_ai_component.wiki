@@ -1,4 +1,4 @@
-# List of tested boards:
+# List implemented of boards:
 
 ## [AI-On-The-Edge-Cam](https://www.tindie.com/products/allexok/ai-on-the-edge-cam-esp32-s3-with-poe-sd-camera/)
 <img src="https://github.com/user-attachments/assets/4e420a0d-6499-481c-9dd2-d2162962f311" width=50% height=50%>
