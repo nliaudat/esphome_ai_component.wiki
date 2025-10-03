@@ -22,6 +22,7 @@ Download full repo or git clone
 
 ### secrets.yaml
 change your wifi passwords and SSID
+
 The number of wifi must be adapt in wifi.yaml
 
 ### globals_AI_component.yaml
@@ -44,7 +45,7 @@ This are the crop zone for digit identification
 * You can view and download the image by clicking the camera.
 <img width="496" height="845" alt="image" src="https://github.com/user-attachments/assets/87ca3598-340f-45e6-9036-3b483579899c" />
 
-## [Optional] Zoom 
+## [Optional] Zoom ROI
 
 _If you have OV2640, OV3660, OV5640, SC101IOT, SC030IOT camera_
  
