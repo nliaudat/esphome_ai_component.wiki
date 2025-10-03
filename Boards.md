@@ -15,3 +15,8 @@ configuration : board_freenove_esp32-s3-n8r8.yaml
 <img src="https://media-cdn.seeedstudio.com/media/catalog/product/cache/bb49d3ec4ee05b6f018e93f896b8a25d/2/-/2-113991115-xiao-esp32-s3-sense.jpg" width=50% height=50%>
 
 configuration : board_Seeed_Studio_XIAO_ESP32-S3_sense.yaml
+
+## [Generic Esp32-S3-N16R8]
+<img src="https://community-assets.home-assistant.io/original/4X/1/5/b/15b9493b1e773115a8866d35fb90eb7946428f8e.jpeg" width=50% height=50%>
+
+configuration : board_generic_esp32-s3-n16r8.yaml
