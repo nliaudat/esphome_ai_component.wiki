@@ -72,6 +72,8 @@ run
 
     python draw_regions.py myimage.jpg
 
+or draw regions directly from https://nliaudat.github.io/esphome_ai_component/
+
 Draw you crop zones, press s key to save and q to quit
 regions.json is generated with your crop zones
 
