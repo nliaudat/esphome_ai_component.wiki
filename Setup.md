@@ -16,7 +16,7 @@ Download full repo or git clone
  - [ ] meter_reader_tflite :
  Start with a minimal config with no camera_window (zoom)
  Copy the model you choose from ./model to the config.yaml directory
- set it's name in model: "dig-class100-0180-s2-q.tflite" 
+ set it's name in model: "digit_recognizer_v4_10cls_RGB.tflite" 
   - [ ] packages :
  Select the board by commenting or not the board include
 
