@@ -52,6 +52,8 @@ _If you have OV2640, OV3660, OV5640, SC101IOT, SC030IOT camera_
 Go to and test zoom factors
 http://[hassio]/developer-tools/action > esphome.[s3cam_tflite]_set_camera_window
 
+(a tool can be used in https://github.com/nliaudat/esphome_ai_component/tree/main/camera_roi_tool)
+
 When your parameters are good, you can set them in config.yaml
 
 
