@@ -52,7 +52,7 @@ _If you have OV2640, OV3660, OV5640, SC101IOT, SC030IOT camera_
 Go to and test zoom factors
 http://[hassio]/developer-tools/action > esphome.[s3cam_tflite]_set_camera_window
 
-(a tool can be used in https://nliaudat.github.io/esphome_ai_component/)
+(a tool can be used in https://github.com/nliaudat/esphome_ai_component/tree/main/draw_regions)
 
 When your parameters are good, you can set them in config.yaml
 
@@ -74,7 +74,7 @@ run
 
     python draw_regions.py myimage.jpg
 
-or draw regions directly from https://nliaudat.github.io/esphome_ai_component/
+or draw regions directly from https://github.com/nliaudat/esphome_ai_component/tree/main/draw_regions
 
 Draw you crop zones, press s key to save and q to quit
 regions.json is generated with your crop zones
