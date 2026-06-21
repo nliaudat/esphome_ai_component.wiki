@@ -79,7 +79,7 @@ or draw regions directly from https://github.com/nliaudat/esphome_ai_component/t
 Draw you crop zones, press s key to save and q to quit
 regions.json is generated with your crop zones
 
-You can set them in globals_AI_component.yaml
+You can set them in your config.yaml under globals:initial_value
 or test them in 
 http://[hassio]/developer-tools/action >esphome.[s3cam_tflite]_set_crop_zones
 
